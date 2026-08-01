@@ -1,0 +1,42 @@
+<!DOCTYPE html><html><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>CBT</title>
+<style>body{font-family:Arial;background:#eef5ff}.c{max-width:900px;margin:auto;background:#fff;padding:20px}.o{display:block;background:#eee;margin:6px;padding:8px}button{margin:5px;padding:8px 15px}</style></head>
+<body><div class='c'><h2>AP TET 2026 - Perspectives of Education (30 MCQs)</h2><div id='q'></div><button onclick='pr()'>Previous</button><button onclick='nx()'>Next</button><button onclick='sb()'>Submit</button><div id='res'></div></div>
+<script>
+const qs=[
+{q:"Education mainly aims at",o:["Punishment", "Holistic Development", "Earning Money", "Memorization"],a:1},
+{q:"Father of Modern Education is",o:["John Dewey", "Rousseau", "Pestalozzi", "Montessori"],a:0},
+{q:"Which agency provides informal education?",o:["School", "Family", "University", "College"],a:1},
+{q:"Child-centred education was strongly advocated by",o:["Rousseau", "Herbart", "Locke", "Plato"],a:0},
+{q:"Which is a formal agency of education?",o:["Temple", "Family", "School", "Media"],a:2},
+{q:"Education develops",o:["Only IQ", "Only Physical Growth", "Overall Personality", "Only Memory"],a:2},
+{q:"Continuous learning is known as",o:["Lifelong Education", "Distance Education", "Online Education", "Non-formal Education"],a:0},
+{q:"Democracy in education emphasizes",o:["Fear", "Participation", "Punishment", "Competition"],a:1},
+{q:"Which education system focuses on experience?",o:["Traditional", "Experimental", "Activity Based", "None"],a:2},
+{q:"Education is a",o:["Social Process", "Business", "Political Party", "Occupation"],a:0},
+{q:"The first teacher of a child is",o:["School", "Mother", "Principal", "Friend"],a:1},
+{q:"Which philosopher emphasized 'Learning by Doing'?",o:["John Dewey", "Plato", "Aristotle", "Herbart"],a:0},
+{q:"Education helps in preserving",o:["Culture", "Pollution", "Conflicts", "Superstitions"],a:0},
+{q:"Which type of education is planned and systematic?",o:["Informal Education", "Formal Education", "Incidental Education", "Home Education"],a:1},
+{q:"National integration can be promoted through",o:["Education", "Punishment", "Competition", "Isolation"],a:0},
+{q:"Education should develop",o:["Creativity", "Fear", "Dependency", "Ignorance"],a:0},
+{q:"Which is an example of Non-formal Education?",o:["Open School", "University Degree", "Classroom Teaching", "Board Examination"],a:0},
+{q:"Education is a process of",o:["Behavioural Change", "Punishment", "Selection", "Migration"],a:0},
+{q:"The main objective of value education is",o:["Character Building", "Increasing Marks", "Job Promotion", "Physical Strength"],a:0},
+{q:"A democratic classroom encourages",o:["Active Participation", "Fear", "Memorization", "Corporal Punishment"],a:0},
+{q:"Education helps an individual to adjust with",o:["Society", "Machines", "Computers", "Buildings"],a:0},
+{q:"The process of education continues",o:["Only in School", "Only in College", "Throughout Life", "Till Employment"],a:2},
+{q:"Which of the following is an objective of education?",o:["Development of Democratic Values", "Increasing Population", "Creating Fear", "Promoting Inequality"],a:0},
+{q:"Which agency of education has the greatest influence during early childhood?",o:["School", "Family", "Peer Group", "Mass Media"],a:1},
+{q:"Which type of education takes place through day-to-day experiences?",o:["Formal Education", "Informal Education", "Technical Education", "Professional Education"],a:1},
+{q:"The ultimate aim of education is",o:["Holistic Development of the Individual", "Passing Examinations", "Getting a Job Only", "Earning Wealth"],a:0},
+{q:"Education promotes national development by",o:["Developing Skilled and Responsible Citizens", "Increasing Illiteracy", "Creating Social Differences", "Discouraging Innovation"],a:0},
+{q:"Which value is mainly promoted through education?",o:["Co-operation", "Violence", "Selfishness", "Discrimination"],a:0},
+{q:"The teacher's primary role in modern education is",o:["Facilitator of Learning", "Controller", "Punisher", "Examiner Only"],a:0},
+{q:"According to modern educational philosophy, the learner should be",o:["Active Participant", "Passive Listener", "Silent Observer", "Only Note Writer"],a:0}
+];let i=0,s=0,a=Array(qs.length).fill(false);
+function d(){let x=qs[i],h=`<h3>Q${i+1}. ${x.q}</h3>`;x.o.forEach((v,k)=>h+=`<label class=o><input type=radio name=r onclick="ck(${i},${k})"> ${v}</label>`);document.getElementById('q').innerHTML=h;}
+function ck(q,o){if(a[q])return;a[q]=true;if(o==qs[q].a)s++;}
+function nx(){if(i<qs.length-1)i++;d();} function pr(){if(i>0)i--;d();}
+function sb(){document.getElementById('res').innerHTML='<h3>Score: '+s+' / '+qs.length+'</h3>';}
+d();
+</script></body></html>
